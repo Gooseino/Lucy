@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+vsrop-client/node_modules/
+vsrop-client/dist/
+
+.claude/
